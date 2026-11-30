@@ -1,0 +1,182 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.idnow.nfcreader",
+    "module": "nfcreader-ux",
+    "version": "1.6.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "prodReleaseVariantProdReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.databinding",
+          "module": "viewbinding",
+          "version": {
+            "requires": "8.11.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "nfcreader-ux-1.6.0.aar",
+          "url": "nfcreader-ux-1.6.0.aar",
+          "size": 561803,
+          "sha512": "977e2d9e8228548e70bb9901544096069617f13f1e5ec11a30a50f93454790df795e490be6f7bb94fe067ebb15df55c9e12fc168eedd71f1c2af869453e179ad",
+          "sha256": "b4934a909467ad396f7b47b91f1e603972a2744db34b0953e49a4d797e88572b",
+          "sha1": "edaddbffbdf2701a8ccd8ad5b87b14c6014cc4f0",
+          "md5": "8442d1f33868700167cb3d058a632445"
+        }
+      ]
+    },
+    {
+      "name": "prodReleaseVariantProdReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-parcelize-runtime",
+          "version": {
+            "requires": "2.2.10"
+          }
+        },
+        {
+          "group": "io.idnow.nfcreader",
+          "module": "nfcreader",
+          "version": {
+            "requires": "1.6.0"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.16.0"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.7.1"
+          }
+        },
+        {
+          "group": "androidx.navigation",
+          "module": "navigation-fragment",
+          "version": {
+            "requires": "2.9.2"
+          }
+        },
+        {
+          "group": "androidx.navigation",
+          "module": "navigation-ui",
+          "version": {
+            "requires": "2.9.2"
+          }
+        },
+        {
+          "group": "io.idnow.design-system.android",
+          "module": "sunflower",
+          "version": {
+            "requires": "2.0.5"
+          }
+        },
+        {
+          "group": "com.airbnb.android",
+          "module": "lottie",
+          "version": {
+            "requires": "6.7.1"
+          }
+        },
+        {
+          "group": "io.insert-koin",
+          "module": "koin-bom",
+          "version": {
+            "requires": "4.1.0"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "io.insert-koin",
+          "module": "koin-core"
+        },
+        {
+          "group": "io.insert-koin",
+          "module": "koin-android"
+        },
+        {
+          "group": "io.insert-koin",
+          "module": "koin-androidx-navigation"
+        },
+        {
+          "group": "org.orbit-mvi",
+          "module": "orbit-core",
+          "version": {
+            "requires": "12.0.1"
+          }
+        },
+        {
+          "group": "org.orbit-mvi",
+          "module": "orbit-viewmodel",
+          "version": {
+            "requires": "12.0.1"
+          }
+        },
+        {
+          "group": "androidx.databinding",
+          "module": "viewbinding",
+          "version": {
+            "requires": "8.11.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "nfcreader-ux-1.6.0.aar",
+          "url": "nfcreader-ux-1.6.0.aar",
+          "size": 561803,
+          "sha512": "977e2d9e8228548e70bb9901544096069617f13f1e5ec11a30a50f93454790df795e490be6f7bb94fe067ebb15df55c9e12fc168eedd71f1c2af869453e179ad",
+          "sha256": "b4934a909467ad396f7b47b91f1e603972a2744db34b0953e49a4d797e88572b",
+          "sha1": "edaddbffbdf2701a8ccd8ad5b87b14c6014cc4f0",
+          "md5": "8442d1f33868700167cb3d058a632445"
+        }
+      ]
+    }
+  ]
+}
