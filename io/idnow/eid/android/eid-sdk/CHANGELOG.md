@@ -1,6 +1,13 @@
 # IDnow - eID SDK Changelog - Android
 
 All notable changes to this project will be documented in this file.
+
+## [1.2.3] - 2026-12-04
+### Added
+- Show an error after 30 seconds of NFC scanning if no eID card is detected, allowing the user to restart the scan.
+### Changed
+- Update Authada library to 4.28.1.
+
 ## [1.2.2] - 2026-06-11
 ### Fixed
 - Fixed on potential crash happening when coming back on pin screens.

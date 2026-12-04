@@ -1,0 +1,235 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.idnow.eid.android",
+    "module": "eid-sdk",
+    "version": "1.2.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "authadaReleaseVariantAuthadaReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.databinding",
+          "module": "viewbinding",
+          "version": {
+            "requires": "8.13.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "eid-sdk-1.2.3.aar",
+          "url": "eid-sdk-1.2.3.aar",
+          "size": 1358677,
+          "sha512": "c3dcecd65bb68ca3d14c693886d88e4425dcbca802b3a2ce23f4be2eb2f7c0c3e7a7df41ab0e3d9307e1607544634164a4d1cf3008936c4d0543fb91311a4b57",
+          "sha256": "993e6819547fb802156dfee706b5b133468ce9c2c5b7776cb15288b642586d48",
+          "sha1": "ac308403d3c8f9a42dac9b1b5d8c8f46c44db386",
+          "md5": "0a909e7b0a460ed379383cff9fc69cc7"
+        }
+      ]
+    },
+    {
+      "name": "authadaReleaseVariantAuthadaReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "de.authada.library",
+          "module": "aal",
+          "version": {
+            "requires": "4.28.1"
+          },
+          "excludes": [
+            {
+              "group": "org.slf4j",
+              "module": "slf4j-jdk14"
+            }
+          ]
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.16.0"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.7.1"
+          }
+        },
+        {
+          "group": "androidx.navigation",
+          "module": "navigation-fragment-ktx",
+          "version": {
+            "requires": "2.9.7"
+          }
+        },
+        {
+          "group": "androidx.navigation",
+          "module": "navigation-ui-ktx",
+          "version": {
+            "requires": "2.9.7"
+          }
+        },
+        {
+          "group": "androidx.fragment",
+          "module": "fragment-ktx",
+          "version": {
+            "requires": "1.8.9"
+          }
+        },
+        {
+          "group": "io.idnow.design-system.android",
+          "module": "sunflower",
+          "version": {
+            "requires": "1.2.31"
+          }
+        },
+        {
+          "group": "com.airbnb.android",
+          "module": "lottie",
+          "version": {
+            "requires": "6.7.1"
+          }
+        },
+        {
+          "group": "androidx.lifecycle",
+          "module": "lifecycle-livedata-ktx",
+          "version": {
+            "requires": "2.10.0"
+          }
+        },
+        {
+          "group": "androidx.lifecycle",
+          "module": "lifecycle-viewmodel-ktx",
+          "version": {
+            "requires": "2.10.0"
+          }
+        },
+        {
+          "group": "com.google.dagger",
+          "module": "dagger",
+          "version": {
+            "requires": "2.59.2"
+          }
+        },
+        {
+          "group": "androidx.constraintlayout",
+          "module": "constraintlayout",
+          "version": {
+            "requires": "2.2.1"
+          }
+        },
+        {
+          "group": "com.squareup.retrofit2",
+          "module": "retrofit",
+          "version": {
+            "requires": "3.0.0"
+          }
+        },
+        {
+          "group": "com.squareup.retrofit2",
+          "module": "converter-gson",
+          "version": {
+            "requires": "3.0.0"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "5.3.2"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "logging-interceptor",
+          "version": {
+            "requires": "5.3.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.10.0"
+          }
+        },
+        {
+          "group": "androidx.databinding",
+          "module": "viewbinding",
+          "version": {
+            "requires": "8.13.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "eid-sdk-1.2.3.aar",
+          "url": "eid-sdk-1.2.3.aar",
+          "size": 1358677,
+          "sha512": "c3dcecd65bb68ca3d14c693886d88e4425dcbca802b3a2ce23f4be2eb2f7c0c3e7a7df41ab0e3d9307e1607544634164a4d1cf3008936c4d0543fb91311a4b57",
+          "sha256": "993e6819547fb802156dfee706b5b133468ce9c2c5b7776cb15288b642586d48",
+          "sha1": "ac308403d3c8f9a42dac9b1b5d8c8f46c44db386",
+          "md5": "0a909e7b0a460ed379383cff9fc69cc7"
+        }
+      ]
+    },
+    {
+      "name": "authadaReleaseVariantAuthadaReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "eid-sdk-1.2.3-javadoc.jar",
+          "url": "eid-sdk-1.2.3-javadoc.jar",
+          "size": 1166179,
+          "sha512": "867935e2909deb085e298e51eb6e26019c761475f6664882a843e5b8a9c565f4835498d3751057c5387e23ad5c70c6965dc9ce593778aa7a6b3d4f24a9711a58",
+          "sha256": "924cced586c1dc04af1d6f0a62df62a476198c9f5e6f1c3d58e9cef13c6fa6a0",
+          "sha1": "b159cd4b4339f8c0f4b84aa893d9969750a82fc7",
+          "md5": "b193f9f0edb332d609154820b900f8e9"
+        }
+      ]
+    }
+  ]
+}

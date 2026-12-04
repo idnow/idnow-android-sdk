@@ -1,0 +1,222 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.idnow.docidv.android.sdk",
+    "module": "eid-light",
+    "version": "1.2.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "lightReleaseVariantLightReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.databinding",
+          "module": "viewbinding",
+          "version": {
+            "requires": "8.13.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "eid-light-1.2.3.aar",
+          "url": "eid-light-1.2.3.aar",
+          "size": 1357735,
+          "sha512": "1bc67dfbff9d0eead4201b64a72ce14335366d40e25daf163f4e83975c7b1939b5905c3a4038ffb376475979ce501204d4c428cd191de8ac1d7e4902f18d0810",
+          "sha256": "beb411513ab83ca6d8d44574f9b0561098d6c118183ad5d83ff77abd2ce47a5a",
+          "sha1": "6251eafa2fedf9cb26c1f2380fb7550e568f72ea",
+          "md5": "411f130357271d8c902b3340efe31de8"
+        }
+      ]
+    },
+    {
+      "name": "lightReleaseVariantLightReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.16.0"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.7.1"
+          }
+        },
+        {
+          "group": "androidx.navigation",
+          "module": "navigation-fragment-ktx",
+          "version": {
+            "requires": "2.9.7"
+          }
+        },
+        {
+          "group": "androidx.navigation",
+          "module": "navigation-ui-ktx",
+          "version": {
+            "requires": "2.9.7"
+          }
+        },
+        {
+          "group": "androidx.fragment",
+          "module": "fragment-ktx",
+          "version": {
+            "requires": "1.8.9"
+          }
+        },
+        {
+          "group": "io.idnow.design-system.android",
+          "module": "sunflower",
+          "version": {
+            "requires": "1.2.31"
+          }
+        },
+        {
+          "group": "com.airbnb.android",
+          "module": "lottie",
+          "version": {
+            "requires": "6.7.1"
+          }
+        },
+        {
+          "group": "androidx.lifecycle",
+          "module": "lifecycle-livedata-ktx",
+          "version": {
+            "requires": "2.10.0"
+          }
+        },
+        {
+          "group": "androidx.lifecycle",
+          "module": "lifecycle-viewmodel-ktx",
+          "version": {
+            "requires": "2.10.0"
+          }
+        },
+        {
+          "group": "com.google.dagger",
+          "module": "dagger",
+          "version": {
+            "requires": "2.59.2"
+          }
+        },
+        {
+          "group": "androidx.constraintlayout",
+          "module": "constraintlayout",
+          "version": {
+            "requires": "2.2.1"
+          }
+        },
+        {
+          "group": "com.squareup.retrofit2",
+          "module": "retrofit",
+          "version": {
+            "requires": "3.0.0"
+          }
+        },
+        {
+          "group": "com.squareup.retrofit2",
+          "module": "converter-gson",
+          "version": {
+            "requires": "3.0.0"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "5.3.2"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "logging-interceptor",
+          "version": {
+            "requires": "5.3.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.10.0"
+          }
+        },
+        {
+          "group": "androidx.databinding",
+          "module": "viewbinding",
+          "version": {
+            "requires": "8.13.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "eid-light-1.2.3.aar",
+          "url": "eid-light-1.2.3.aar",
+          "size": 1357735,
+          "sha512": "1bc67dfbff9d0eead4201b64a72ce14335366d40e25daf163f4e83975c7b1939b5905c3a4038ffb376475979ce501204d4c428cd191de8ac1d7e4902f18d0810",
+          "sha256": "beb411513ab83ca6d8d44574f9b0561098d6c118183ad5d83ff77abd2ce47a5a",
+          "sha1": "6251eafa2fedf9cb26c1f2380fb7550e568f72ea",
+          "md5": "411f130357271d8c902b3340efe31de8"
+        }
+      ]
+    },
+    {
+      "name": "lightReleaseVariantLightReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "eid-light-1.2.3-javadoc.jar",
+          "url": "eid-light-1.2.3-javadoc.jar",
+          "size": 1166149,
+          "sha512": "4cccb5407d7b99354621b0f7f6e43033d30d39e9306e519cd900078e225c1b7de9f5a1abb3102b327ffa36bb487051a0b458e46c03604fa0401ec9563ae871a3",
+          "sha256": "6399da1850e374f1e3105d71d9b8a95fd57572e7e509d1022a4c29e05936dc59",
+          "sha1": "5d2dbe9cf1f88013a97188f54b61c7431b85daeb",
+          "md5": "3fb1c53f1f1fcabc658d3f73a80f0fc9"
+        }
+      ]
+    }
+  ]
+}
