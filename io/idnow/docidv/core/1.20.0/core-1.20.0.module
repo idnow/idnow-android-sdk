@@ -1,0 +1,111 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.idnow.docidv",
+    "module": "core",
+    "version": "1.20.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.1.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.idnow.docidv",
+          "module": "common",
+          "version": {
+            "requires": "1.20.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-1.20.0.aar",
+          "url": "core-1.20.0.aar",
+          "size": 28799,
+          "sha512": "fa3945f1ed42933c6a37c2a3e14b9ef3486335ba2f8ef2845394b3e54b9af4249de0fda7bc07117833ccb19fed727ab04c02e07e6c8fb53cc5339f32a2ff5f84",
+          "sha256": "22ac908f835f1cc9fc89b6c84b880bff068183197c64cddf7e7ee4eac47ccdba",
+          "sha1": "9c0a91352027b8cb620dee15f198bf8f61d301e9",
+          "md5": "7795ad2f52900596f05f25f3b212348e"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.7.1"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.13.1"
+          }
+        },
+        {
+          "group": "io.insert-koin",
+          "module": "koin-android",
+          "version": {
+            "requires": "4.1.1"
+          }
+        },
+        {
+          "group": "io.idnow.docidv",
+          "module": "common",
+          "version": {
+            "requires": "1.20.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-1.20.0.aar",
+          "url": "core-1.20.0.aar",
+          "size": 28799,
+          "sha512": "fa3945f1ed42933c6a37c2a3e14b9ef3486335ba2f8ef2845394b3e54b9af4249de0fda7bc07117833ccb19fed727ab04c02e07e6c8fb53cc5339f32a2ff5f84",
+          "sha256": "22ac908f835f1cc9fc89b6c84b880bff068183197c64cddf7e7ee4eac47ccdba",
+          "sha1": "9c0a91352027b8cb620dee15f198bf8f61d301e9",
+          "md5": "7795ad2f52900596f05f25f3b212348e"
+        }
+      ]
+    }
+  ]
+}

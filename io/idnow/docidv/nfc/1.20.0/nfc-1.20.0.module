@@ -1,0 +1,104 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.idnow.docidv",
+    "module": "nfc",
+    "version": "1.20.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.1.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "nfc-1.20.0.aar",
+          "url": "nfc-1.20.0.aar",
+          "size": 31989,
+          "sha512": "9ddec1cbc5ed8f0350990a2c99445b061061ba309cef9337677d7522dd0306a65a7413b4d877cc5fd3434b6e5ae74f56522f9d10dd711e49166ec2bd57bf14ce",
+          "sha256": "0f5139b81374e93784d311bba0da35c2fa124eea8d2d71bd0fd2219c9c9c5ba4",
+          "sha1": "af3bc6d9b871f3988dc140a6ee59dfe389811ffa",
+          "md5": "151564890c236e81e1faa8f04a20c64c"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.idnow.docidv",
+          "module": "common",
+          "version": {
+            "requires": "1.20.0"
+          }
+        },
+        {
+          "group": "androidx.fragment",
+          "module": "fragment-ktx",
+          "version": {
+            "requires": "1.8.6"
+          }
+        },
+        {
+          "group": "io.idnow.nfcreader",
+          "module": "nfcreader-ux",
+          "version": {
+            "requires": "1.4.1"
+          }
+        },
+        {
+          "group": "io.idnow.insights.android",
+          "module": "insights-sdk",
+          "version": {
+            "requires": "1.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "nfc-1.20.0.aar",
+          "url": "nfc-1.20.0.aar",
+          "size": 31989,
+          "sha512": "9ddec1cbc5ed8f0350990a2c99445b061061ba309cef9337677d7522dd0306a65a7413b4d877cc5fd3434b6e5ae74f56522f9d10dd711e49166ec2bd57bf14ce",
+          "sha256": "0f5139b81374e93784d311bba0da35c2fa124eea8d2d71bd0fd2219c9c9c5ba4",
+          "sha1": "af3bc6d9b871f3988dc140a6ee59dfe389811ffa",
+          "md5": "151564890c236e81e1faa8f04a20c64c"
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,14 @@
 ## IDnow - DocIDV SDK Changelog - Android
 
+## [1.20.0] - 2026-12-07
+### Added
+The SDK can now read identity document chips with IDnow's in-house NFC component.
+The retry screen can now be configured to be hidden.
+Identifications started on rooted or emulated devices can now be detected and blocked.
+
+### Fixed
+Internal bug fixes and stability improvements.
+
 ## [1.19.0] - 2026-11-03
 ### Fixed
 Smoother loading transition when starting a video identification.

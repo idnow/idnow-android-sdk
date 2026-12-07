@@ -1,0 +1,83 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.idnow.docidv",
+    "module": "common",
+    "version": "1.20.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.1.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "common-1.20.0.aar",
+          "url": "common-1.20.0.aar",
+          "size": 33784,
+          "sha512": "e277bf307226b818c342669d2e1604d0a0950c3cff864ee7094b159109a018f6e43ba7cd4ab49ea3f243def2099d8f395e2603798590d781856a81d948986206",
+          "sha256": "b3806d5c1ab8f54e667829dd5b450008df8d5a99ed86798932712b3d512f81ba",
+          "sha1": "97bae3e68717f3103c15c4e043a1ca1689735a78",
+          "md5": "04df64330686f913bce99d8937564040"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.fragment",
+          "module": "fragment-ktx",
+          "version": {
+            "requires": "1.8.6"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "common-1.20.0.aar",
+          "url": "common-1.20.0.aar",
+          "size": 33784,
+          "sha512": "e277bf307226b818c342669d2e1604d0a0950c3cff864ee7094b159109a018f6e43ba7cd4ab49ea3f243def2099d8f395e2603798590d781856a81d948986206",
+          "sha256": "b3806d5c1ab8f54e667829dd5b450008df8d5a99ed86798932712b3d512f81ba",
+          "sha1": "97bae3e68717f3103c15c4e043a1ca1689735a78",
+          "md5": "04df64330686f913bce99d8937564040"
+        }
+      ]
+    }
+  ]
+}
