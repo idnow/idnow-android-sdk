@@ -1,0 +1,90 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.idnow.docidv",
+    "module": "ai",
+    "version": "1.20.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.1.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ai-1.20.1.aar",
+          "url": "ai-1.20.1.aar",
+          "size": 7397,
+          "sha512": "2c9a1abeaa246a8eed4eb1891a30895085ca8faa75f135c8f94dbd30c4c012770a10f95db329feebf7a3f2650f8f4c711eae072d84ee3d3f9966e6fa24fdc895",
+          "sha256": "8a0b465a4f8c05ce3a0670b50c70f29b00173a9dc1025efbd1fac7dea7b58818",
+          "sha1": "4fe8079288d2f4dd0859b242eaef9aab0e66c38a",
+          "md5": "63a824c2634d9be27d781fb42722803c"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.idnow.docidv",
+          "module": "common",
+          "version": {
+            "requires": "1.20.1"
+          }
+        },
+        {
+          "group": "io.idnow.docidv.android.sdk",
+          "module": "ai",
+          "version": {
+            "requires": "1.20.5"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ai-1.20.1.aar",
+          "url": "ai-1.20.1.aar",
+          "size": 7397,
+          "sha512": "2c9a1abeaa246a8eed4eb1891a30895085ca8faa75f135c8f94dbd30c4c012770a10f95db329feebf7a3f2650f8f4c711eae072d84ee3d3f9966e6fa24fdc895",
+          "sha256": "8a0b465a4f8c05ce3a0670b50c70f29b00173a9dc1025efbd1fac7dea7b58818",
+          "sha1": "4fe8079288d2f4dd0859b242eaef9aab0e66c38a",
+          "md5": "63a824c2634d9be27d781fb42722803c"
+        }
+      ]
+    }
+  ]
+}

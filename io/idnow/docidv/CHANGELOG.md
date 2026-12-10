@@ -1,5 +1,9 @@
 ## IDnow - DocIDV SDK Changelog - Android
 
+## [1.20.1] - 2026-12-08
+### Fixed
+Internal bug fixes and stability improvements.
+
 ## [1.20.0] - 2026-12-07
 ### Added
 The SDK can now read identity document chips with IDnow's in-house NFC component.
